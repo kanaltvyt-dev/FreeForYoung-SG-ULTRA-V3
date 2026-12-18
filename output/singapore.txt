@@ -2,9 +2,16 @@
 #announce: Singapore only
 #subscription-auto-update-enable: 1
 #subscriptions-sort-type: ping
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM@54.179.28.97:8443#🇸🇬15@shadowsockskeys
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬
-trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey
-vless://690ad3be-991b-4a2c-b351-42dd06789d03@162.128.71.118:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3ZKNZEktRaPxt-XoWmx68EGsFwglnICVkvIl96973iA&security=reality&sid=4014ce9b0d82ad9d&sni=www.bing.com&type=tcp#Telegram:@v2rayng3
-vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&encryption=none&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f85930b7b7fd1b57#برای
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@149.28.130.108:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=searchcreativejobsandshowcaseyourartistictalents.com#Tel-@AZARBAYJAB1🍶
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.52:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#🇸🇬SG-🚀@VPNine1
+vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&host=yahoo.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#Channel
+vless://9206ae06-88ee-49b1-a558-531ade80fcaa@178.128.112.70:443?flow=xtls-rprx-vision&spx=/&pbk=-O8QFkqeMAc6TzQp6eY1s38my_8jhBd7HDHxNki6QlY&encryption=none&headerType=none&type=tcp&sni=www.amazon.com&fp=chrome&sid=7f7f&security=reality#@v2rayng3
+vless://b17f6233-6726-41ff-9f62-fde7ccdbd282@545.150333.xyz:21001?security=reality&encryption=none&pbk=7RyQhh-unO6BjkHRVycWKlFyQgJ3vi5_bAI3Mc8CGCA&headerType=none&type=tcp&sni=www.cloudflare.com&sid=c6887d3b76ef73c9#@sora1co
 vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#@ConfigV2RayNG
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#@VPsave
 vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#@i10VPN¹⁰
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#%F0%9F%87%B8%F0%9F%87%ACSG-158.173.142.9-1416
