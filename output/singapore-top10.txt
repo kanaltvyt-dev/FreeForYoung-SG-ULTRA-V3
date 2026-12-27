@@ -2,13 +2,11 @@
 #announce: Singapore only
 #subscription-auto-update-enable: 1
 #subscriptions-sort-type: ping
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOeEVEejZRVThIaFV2T1ZQaXB5amV4@18.139.206.83:60626#🇸🇬
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.124.168.9:19999#ᴛᴇʟᴇɢʀᴀᴍ
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.39:19999#🇸🇬05
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.180:8080#🇸🇬04
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net
 trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#🇸🇬04
 vless://59413788-5d3f-4860-8fbb-d411b82cb4eb@onhit.shalanax.com:443?type=tcp&security=tls&headerType=none&insecure=1&alpn=h2,http/1.1&sni=teams.microsoft.com&encryption=none&allowInsecure=1&fp=chrome#🇸🇬06
-vless://5c03c190-b7e7-40ee-bdff-df71a1be8e29@217.142.185.237:2053?type=ws&headerType=none&host=217.142.185.237&path=/#ᴛᴇʟᴇɢʀᴀᴍ
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.81:8443?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp&encryption=none#@VPsave
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#@NexGozar
+vless://690ad3be-991b-4a2c-b351-42dd06789d03@162.128.71.118:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3ZKNZEktRaPxt-XoWmx68EGsFwglnICVkvIl96973iA&security=reality&sid=4014ce9b0d82ad9d&sni=www.bing.com&type=tcp#Telegram:@v2rayng3
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#@v2ray313
